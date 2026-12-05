@@ -1,8 +1,8 @@
-version: 0.6.6
+version: 0.7.1
 files:
-  - url: live-postit-0.6.6.AppImage
-    sha512: SpLudOrR7UHIbkCGl22SFiV3pSSJlUxm8Pt2XR1AFuCu/9kocnK3NTqKUOr37pFJxQDhTgqeXffWkZvrQW5fRg==
-    size: 98148412
-path: live-postit-0.6.6.AppImage
-sha512: SpLudOrR7UHIbkCGl22SFiV3pSSJlUxm8Pt2XR1AFuCu/9kocnK3NTqKUOr37pFJxQDhTgqeXffWkZvrQW5fRg==
-releaseDate: '2026-11-23T18:03:36.000Z'
+  - url: live-postit-0.7.1.AppImage
+    sha512: lm2IjPF4ikb0LXMveOqP2wX6nWB0mBGrj6NjU5r9IgV0m65jpHzc2p+02WZND0Z5bwGeNgtmLv2m1zm1cEFWcg==
+    size: 98078754
+path: live-postit-0.7.1.AppImage
+sha512: lm2IjPF4ikb0LXMveOqP2wX6nWB0mBGrj6NjU5r9IgV0m65jpHzc2p+02WZND0Z5bwGeNgtmLv2m1zm1cEFWcg==
+releaseDate: '2026-12-05T17:41:00Z'

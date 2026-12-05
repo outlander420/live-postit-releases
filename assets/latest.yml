@@ -1,8 +1,8 @@
-version: 0.6.6
+version: 0.7.1
 files:
-  - url: live-postit-Setup-0.6.6.exe
-    sha512: x53BDokB8dG+xGpqZHtHgJ2WSYlAfz0qk22s4ZM1REDVA6YB+a26u5y90apNp+8uZM5BZtdpfFCH11GHLV9yVg==
-    size: 82787145
-path: live-postit-Setup-0.6.6.exe
-sha512: x53BDokB8dG+xGpqZHtHgJ2WSYlAfz0qk22s4ZM1REDVA6YB+a26u5y90apNp+8uZM5BZtdpfFCH11GHLV9yVg==
-releaseDate: '2026-11-23T18:03:36.000Z'
+  - url: live-postit-Setup-0.7.1.exe
+    sha512: 310ONUAw/akyHcvOJqiB1aMdATnsnFnpga70VcICvGjkKypCPqVuWqKOyR6+Ylt4orj3c4uFsyI1rz2ALOWrag==
+    size: 82404009
+path: live-postit-Setup-0.7.1.exe
+sha512: 310ONUAw/akyHcvOJqiB1aMdATnsnFnpga70VcICvGjkKypCPqVuWqKOyR6+Ylt4orj3c4uFsyI1rz2ALOWrag==
+releaseDate: '2026-12-05T17:41:00Z'

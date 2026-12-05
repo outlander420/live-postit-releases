@@ -55,7 +55,7 @@
 
         <div class="hero-wall" aria-hidden="true">
           <div class="note sun">
-            <div class="note-text">Ship v0.6.6</div>
+            <div class="note-text">Ship v0.7.1</div>
             <span class="note-tag">today</span>
           </div>
           <div class="note sky">
@@ -246,7 +246,7 @@
             <div class="guide-num">1</div>
             <h3>Install it</h3>
             <p>Grab your platform's file in the <a href="#download">Download</a> section and run it.</p>
-            <p class="guide-tip">Linux AppImage? Run <code>chmod +x live-postit-0.6.6.AppImage</code> first.</p>
+            <p class="guide-tip">Linux AppImage? Run <code>chmod +x live-postit-0.7.1.AppImage</code> first.</p>
           </div>
           <div class="guide-step reveal">
             <div class="guide-num">2</div>
@@ -319,10 +319,22 @@
       <section class="section">
         <div class="section-head reveal">
           <span class="eyebrow">Latest</span>
-          <h2>What's new in v0.6.6</h2>
-          <p>A more reliable and more alive Android app, plus everything from v0.6.5.</p>
+          <h2>What's new in v0.7.1</h2>
+          <p>Restore after reinstall now works via the system file picker, with no duplicate walls.</p>
         </div>
         <ul class="changelog-list">
+          <li class="reveal"><strong>Reinstall restore fixed</strong>Android hides files from a previous install, so the app now lets you pick your backup (saved in Downloads/Live PostIt) with the system picker and merges it without duplicate Home or Quick Notes walls.</li>
+          
+          <li class="reveal"><strong>Restore actually restores</strong>Reinstalling now offers your backup and merges it without duplicate Home/Quick Notes walls. Import merges note-by-note, and Settings shows where the backup was saved.</li>
+          <li class="reveal"><strong>Heading editing &amp; wall delete</strong>Tap a note's heading to edit it in place, and the delete/rename buttons in the menu now work.</li>
+          
+          <li class="reveal"><strong>Restore and updates actually work</strong>The Android bridge was calling a Capacitor API that does not exist, so plugin-backed features failed silently. Backup restore, in-app update check/install and file export now use the real bridge.</li>
+          
+          <li class="reveal"><strong>Home-screen widget &amp; quick capture</strong>See your latest notes right on the home screen, and add a note from a persistent notification (opt-in).</li>
+          <li class="reveal"><strong>Notes survive reinstall</strong>Every change is backed up to your phone's Downloads folder and restored automatically after reinstalling.</li>
+          <li class="reveal"><strong>Search filters</strong>Filter by note color, wall scope, or attachments alongside your text query.</li>
+          <li class="reveal"><strong>Reliability &amp; polish</strong>Trash auto-purges after 30 days, sync overwrites are clearly flagged, all confirmations are in-app, and keyboard handling is fixed.</li>
+
           <li class="reveal"><strong>Menu &amp; Settings, for good</strong>The hamburger now opens on the first touch even if a native plugin call fails, and Settings has its own button in the app bar. A CSP violation that blocked inline styling on Android was removed.</li>
           <li class="reveal"><strong>A more alive phone app</strong>The drawer slides in with a short settling cascade, notes arrive as a gentle stagger, every control gives quiet press feedback, the active tab draws itself in, and the device adds a tiny haptic tick on key actions. Reduced-motion is respected.</li>
           <li class="reveal"><strong>Earlier phone fixes</strong>Resize grip, wall rename/delete, search dismiss, no keyboard on Add, smooth scrolling, FAB above notes, and per-note text size.</li>
@@ -403,7 +415,7 @@
             </div>
             <h3>Windows</h3>
             <p class="dl-size">79 MB &middot; .exe installer</p>
-            <a href="assets/live-postit-Setup-0.6.6.exe" class="btn primary">Download for Windows</a>
+            <a href="assets/live-postit-Setup-0.7.1.exe" class="btn primary">Download for Windows</a>
           </div>
           <div class="download-card reveal">
             <div class="dl-icon" style="background: var(--note-mint);">
@@ -411,8 +423,8 @@
             </div>
             <h3>Linux</h3>
             <p class="dl-size">89 MB &middot; .tar.gz archive</p>
-            <a href="assets/live-postit-0.6.6.tar.gz" class="btn primary">Download for Linux</a>
-            <p class="dl-alt"><a href="assets/live-postit-0.6.6.AppImage">Or AppImage (94 MB)</a></p>
+            <a href="assets/live-postit-0.7.1.tar.gz" class="btn primary">Download for Linux</a>
+            <p class="dl-alt"><a href="assets/live-postit-0.7.1.AppImage">Or AppImage (94 MB)</a></p>
             <p class="dl-alt"><a href="assets/live-postit-installer.sh">One-click installer (auto desktop entry)</a></p>
           </div>
           <div class="download-card reveal">
@@ -421,7 +433,7 @@
             </div>
             <h3>Android</h3>
             <p class="dl-size">3.6 MB &middot; .apk</p>
-            <a href="assets/live-postit-0.6.6.apk" class="btn primary">Download for Android</a>
+            <a href="assets/live-postit-0.7.1.apk" class="btn primary">Download for Android</a>
             <p class="dl-alt">Enable "Install unknown apps" for your browser, then open the file.</p>
           </div>
         </div>
@@ -444,14 +456,14 @@
             <h3>Linux (AppImage)</h3>
             <ol>
               <li>Make it executable:
-                <pre>chmod +x live-postit-0.6.6.AppImage</pre>
+                <pre>chmod +x live-postit-0.7.1.AppImage</pre>
               </li>
               <li>Run it:
-                <pre>./live-postit-0.6.6.AppImage</pre>
+                <pre>./live-postit-0.7.1.AppImage</pre>
               </li>
               <li>If nothing opens, install <code>libfuse2</code> and try again.</li>
               <li>Still blank? Launch with
-                <pre>./live-postit-0.6.6.AppImage --no-sandbox --disable-gpu</pre>
+                <pre>./live-postit-0.7.1.AppImage --no-sandbox --disable-gpu</pre>
               </li>
             </ol>
             <p style="margin-top:14px;"><strong>Install to your apps menu</strong> (so it shows in your launcher):</p>
@@ -469,7 +481,7 @@
           Made with <span class="heart">&hearts;</span> by
           <a href="https://github.com/outlander420" target="_blank" rel="noopener">Yashvardhan</a>
         </p>
-        <p>Live PostIt &middot; v0.6.6</p>
+        <p>Live PostIt &middot; v0.7.1</p>
         <p class="fine">This site hosts release binaries and update metadata only. Source lives in a private repository.</p>
       </div>
     </footer>
