@@ -69,7 +69,7 @@
             <li><strong>macOS:</strong> coming soon.</li>
           </ul>
           <div class="callout">
-            <strong>Linux AppImage:</strong> run <code>chmod +x live-postit-0.7.1.AppImage</code> first. If the window is blank, launch with <code>--no-sandbox --disable-gpu</code> (the installer does this for you).
+            <strong>Linux AppImage:</strong> run <code>chmod +x live-postit-0.8.0.AppImage</code> first. If the window is blank, launch with <code>--no-sandbox --disable-gpu</code> (the installer does this for you).
           </div>
 
           <h3>Make your first note</h3>
@@ -274,7 +274,7 @@
             <li><strong>Linux:</strong> <code>~/.config/Live PostIt</code></li>
             <li><strong>Windows:</strong> <code>%APPDATA%\Live PostIt</code></li>
           </ul>
-          <p>Your walls are saved in a <code>walls.json</code> file, and the app keeps 30 rolling backups alongside it. Nothing is uploaded unless you turn on sharing or sync.</p>
+          <p>Your walls are saved in a <code>walls.json</code> file, and the app keeps automatic backups (recent saves, hourly for a day, and daily for a month) alongside it. Nothing is uploaded unless you turn on sharing or sync.</p>
         </section>
 
         <section id="upgrade" class="manual-section">
@@ -308,19 +308,19 @@ update-desktop-database ~/.local/share/applications 2>/dev/null || true</pre>
           <h2>Troubleshooting</h2>
           <h3>The window is blank (Linux)</h3>
           <p>Some systems need extra flags. Launch with:</p>
-          <pre>./live-postit-0.7.1.AppImage --no-sandbox --disable-gpu</pre>
+          <pre>./live-postit-0.8.0.AppImage --no-sandbox --disable-gpu</pre>
           <p>The one-click installer bakes these in automatically.</p>
 
           <h3>AppImage won't run (Linux)</h3>
           <p>Make sure it's executable and that <code>libfuse2</code> is installed:</p>
-          <pre>chmod +x live-postit-0.7.1.AppImage
+          <pre>chmod +x live-postit-0.8.0.AppImage
 sudo apt install libfuse2</pre>
 
           <h3>Sharing isn't updating</h3>
           <p>Check that your Firebase project has <strong>Anonymous</strong> auth enabled and that the database rules allow reads/writes for authenticated users. Publishing rules can take up to 24 hours to fully take effect.</p>
 
           <h3>I lost my notes</h3>
-          <p>Check the <a href="#walls">Trash</a> wall first. If you've exported before, re-import your latest JSON backup. Otherwise, look in your data folder for the 30 rolling backups.</p>
+          <p>Check the <a href="#walls">Trash</a> wall first. If you've exported before, re-import your latest JSON backup. Otherwise, look in your data folder for the automatic backups (recent saves, hourly and daily).</p>
         </section>
 
         <div class="manual-footer">
@@ -336,7 +336,7 @@ sudo apt install libfuse2</pre>
           Made with <span class="heart">&hearts;</span> by
           <a href="https://github.com/outlander420" target="_blank" rel="noopener">Yashvardhan</a>
         </p>
-        <p>Live PostIt &middot; v0.7.1</p>
+        <p>Live PostIt &middot; v0.8.0</p>
       </div>
     </footer>
 

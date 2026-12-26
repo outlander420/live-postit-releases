@@ -1,8 +1,8 @@
-version: 0.7.1
+version: 0.8.0
 files:
-  - url: live-postit-Setup-0.7.1.exe
-    sha512: 310ONUAw/akyHcvOJqiB1aMdATnsnFnpga70VcICvGjkKypCPqVuWqKOyR6+Ylt4orj3c4uFsyI1rz2ALOWrag==
-    size: 82404009
-path: live-postit-Setup-0.7.1.exe
-sha512: 310ONUAw/akyHcvOJqiB1aMdATnsnFnpga70VcICvGjkKypCPqVuWqKOyR6+Ylt4orj3c4uFsyI1rz2ALOWrag==
-releaseDate: '2026-12-05T17:41:00Z'
+  - url: https://github.com/outlander420/live-postit-releases/releases/download/v0.8.0/live-postit-Setup-0.8.0.exe
+    sha512: mgy7GRMLFP/BajhN9jvCO17L78TUmD+CI91KZv5+j36TC8K8AQZquodlWXX1bJe6xyFo9XU+Dh38LycCL+3nrQ==
+    size: 122186671
+path: https://github.com/outlander420/live-postit-releases/releases/download/v0.8.0/live-postit-Setup-0.8.0.exe
+sha512: mgy7GRMLFP/BajhN9jvCO17L78TUmD+CI91KZv5+j36TC8K8AQZquodlWXX1bJe6xyFo9XU+Dh38LycCL+3nrQ==
+releaseDate: '2026-12-26T16:44:09Z'

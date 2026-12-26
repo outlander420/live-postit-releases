@@ -1,8 +1,8 @@
-version: 0.7.1
+version: 0.8.0
 files:
-  - url: live-postit-0.7.1.AppImage
-    sha512: lm2IjPF4ikb0LXMveOqP2wX6nWB0mBGrj6NjU5r9IgV0m65jpHzc2p+02WZND0Z5bwGeNgtmLv2m1zm1cEFWcg==
-    size: 98078754
-path: live-postit-0.7.1.AppImage
-sha512: lm2IjPF4ikb0LXMveOqP2wX6nWB0mBGrj6NjU5r9IgV0m65jpHzc2p+02WZND0Z5bwGeNgtmLv2m1zm1cEFWcg==
-releaseDate: '2026-12-05T17:41:00Z'
+  - url: https://github.com/outlander420/live-postit-releases/releases/download/v0.8.0/live-postit-0.8.0.AppImage
+    sha512: zF1farMUzxvwJlqSZeZx0rTVAnXItP08lffPAGDRma/H59ESW01zHiohKbcLns9mryskZW36PNkvguESBhOamg==
+    size: 124412166
+path: https://github.com/outlander420/live-postit-releases/releases/download/v0.8.0/live-postit-0.8.0.AppImage
+sha512: zF1farMUzxvwJlqSZeZx0rTVAnXItP08lffPAGDRma/H59ESW01zHiohKbcLns9mryskZW36PNkvguESBhOamg==
+releaseDate: '2026-12-26T16:44:09Z'

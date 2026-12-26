@@ -55,7 +55,7 @@
 
         <div class="hero-wall" aria-hidden="true">
           <div class="note sun">
-            <div class="note-text">Ship v0.7.1</div>
+            <div class="note-text">Ship v0.8.0</div>
             <span class="note-tag">today</span>
           </div>
           <div class="note sky">
@@ -246,7 +246,7 @@
             <div class="guide-num">1</div>
             <h3>Install it</h3>
             <p>Grab your platform's file in the <a href="#download">Download</a> section and run it.</p>
-            <p class="guide-tip">Linux AppImage? Run <code>chmod +x live-postit-0.7.1.AppImage</code> first.</p>
+            <p class="guide-tip">Linux AppImage? Run <code>chmod +x live-postit-0.8.0.AppImage</code> first.</p>
           </div>
           <div class="guide-step reveal">
             <div class="guide-num">2</div>
@@ -294,7 +294,7 @@
             </div>
             <div class="faq-item reveal">
               <button class="faq-q" aria-expanded="false">Where is my data stored?<span class="faq-icon">+</span></button>
-              <div class="faq-a"><div class="faq-a-inner">On your computer, in <code>~/.config/Live PostIt</code> (Linux) or <code>%APPDATA%\Live PostIt</code> (Windows). The app also keeps 30 rolling backups automatically, and you can export everything to a JSON file anytime.</div></div>
+              <div class="faq-a"><div class="faq-a-inner">On your computer, in <code>~/.config/Live PostIt</code> (Linux) or <code>%APPDATA%\Live PostIt</code> (Windows). The app also keeps automatic backups (recent saves, hourly for a day, and daily for a month), and you can export everything to a JSON file anytime.</div></div>
             </div>
             <div class="faq-item reveal">
               <button class="faq-q" aria-expanded="false">Do I need an internet connection?<span class="faq-icon">+</span></button>
@@ -319,31 +319,22 @@
       <section class="section">
         <div class="section-head reveal">
           <span class="eyebrow">Latest</span>
-          <h2>What's new in v0.7.1</h2>
-          <p>Restore after reinstall now works via the system file picker, with no duplicate walls.</p>
+          <h2>What's new in v0.8.0</h2>
+          <p>Multi-select, wall templates, reminders, text export, encrypted storage, and an update flow that actually restarts.</p>
         </div>
         <ul class="changelog-list">
-          <li class="reveal"><strong>Reinstall restore fixed</strong>Android hides files from a previous install, so the app now lets you pick your backup (saved in Downloads/Live PostIt) with the system picker and merges it without duplicate Home or Quick Notes walls.</li>
-          
-          <li class="reveal"><strong>Restore actually restores</strong>Reinstalling now offers your backup and merges it without duplicate Home/Quick Notes walls. Import merges note-by-note, and Settings shows where the backup was saved.</li>
-          <li class="reveal"><strong>Heading editing &amp; wall delete</strong>Tap a note's heading to edit it in place, and the delete/rename buttons in the menu now work.</li>
-          
-          <li class="reveal"><strong>Restore and updates actually work</strong>The Android bridge was calling a Capacitor API that does not exist, so plugin-backed features failed silently. Backup restore, in-app update check/install and file export now use the real bridge.</li>
-          
-          <li class="reveal"><strong>Home-screen widget &amp; quick capture</strong>See your latest notes right on the home screen, and add a note from a persistent notification (opt-in).</li>
-          <li class="reveal"><strong>Notes survive reinstall</strong>Every change is backed up to your phone's Downloads folder and restored automatically after reinstalling.</li>
-          <li class="reveal"><strong>Search filters</strong>Filter by note color, wall scope, or attachments alongside your text query.</li>
-          <li class="reveal"><strong>Reliability &amp; polish</strong>Trash auto-purges after 30 days, sync overwrites are clearly flagged, all confirmations are in-app, and keyboard handling is fixed.</li>
-
-          <li class="reveal"><strong>Menu &amp; Settings, for good</strong>The hamburger now opens on the first touch even if a native plugin call fails, and Settings has its own button in the app bar. A CSP violation that blocked inline styling on Android was removed.</li>
-          <li class="reveal"><strong>A more alive phone app</strong>The drawer slides in with a short settling cascade, notes arrive as a gentle stagger, every control gives quiet press feedback, the active tab draws itself in, and the device adds a tiny haptic tick on key actions. Reduced-motion is respected.</li>
-          <li class="reveal"><strong>Earlier phone fixes</strong>Resize grip, wall rename/delete, search dismiss, no keyboard on Add, smooth scrolling, FAB above notes, and per-note text size.</li>
-          <li class="reveal"><strong>Android in-app updates</strong>Check for new versions, download the APK with checksum verification, and open the system installer — right from the new menu.</li>
-          <li class="reveal"><strong>Encrypted shared walls</strong>Shared-wall contents are now end-to-end encrypted with a key derived from your share code, and database rules restrict writes to the owner and joined members.</li>
-          <li class="reveal"><strong>Fixed automatic updates</strong>"Check for updates" no longer throws an error, "Install and restart" actually installs and relaunches, and the running version is shown in Settings.</li>
-          <li class="reveal"><strong>Android improvements</strong>Wall image export now works on Android; attachment save and JSON export were fixed. Signing secrets and file exposure were hardened.</li>
-          <li class="reveal"><strong>Privacy control</strong>The anonymous usage check-in can now be turned off in Settings, and check-in records are only readable by their owner.</li>
-          <li class="reveal"><strong>Everything from v0.6.1</strong>Live shared-wall sync, editor badges, Android edge-to-edge, and earlier UI fixes are all included.</li>
+          <li class="reveal"><strong>Multi-select &amp; bulk actions</strong>Shift/Ctrl-click or press Ctrl+A to select several notes, then recolor, move, duplicate or delete them together from a floating toolbar.</li>
+          <li class="reveal"><strong>Wall templates</strong>Start a wall from a template: Blank, To-do, Ideas, Meeting or Shopping, each with pre-made notes.</li>
+          <li class="reveal"><strong>Archive walls</strong>Hide a wall from the tab strip without deleting it; restore it from the &ldquo;Archived&rdquo; tab or Settings.</li>
+          <li class="reveal"><strong>Reminders</strong>Give a note a date and time; a badge appears and a desktop notification plus in-app toast fires when it is due.</li>
+          <li class="reveal"><strong>Markdown &amp; HTML export</strong>Export a wall as Markdown or a standalone styled HTML page, in addition to PNG and PDF.</li>
+          <li class="reveal"><strong>Import from Google Keep &amp; Markdown</strong>Bring in a Keep Takeout JSON or Markdown/TXT files as a new wall.</li>
+          <li class="reveal"><strong>Backup restore &amp; diagnostics</strong>Restore any automatic backup from Settings, and export a metadata-only diagnostics report. Backups now keep recent saves plus hourly and daily history.</li>
+          <li class="reveal"><strong>Safer storage</strong>Walls and attachments are encrypted at rest with the OS keyring when available, saves are atomic and ordered, and an unreadable store is never discarded &mdash; the app offers to restore the richest readable backup.</li>
+          <li class="reveal"><strong>Configurable shortcut &amp; language</strong>Change the global quick-note shortcut, and switch the interface between English and Espa&ntilde;ol.</li>
+          <li class="reveal"><strong>Sharing hardened</strong>Shared-wall updates fail closed if a key is missing or wrong, leaving a shared wall no longer deletes it for others, and Firebase rules are tighter.</li>
+          <li class="reveal"><strong>Update &amp; restart fixed</strong>&ldquo;Install and restart&rdquo; now quits the tray app, installs the downloaded update and relaunches it.</li>
+          <li class="reveal"><strong>Everything from v0.7.1</strong>SAF restore after reinstall, prompt-free merge import, heading editing, Android widget, quick capture, search filters, encrypted shared walls and earlier fixes are included.</li>
         </ul>
       </section>
 
@@ -414,17 +405,17 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5l8-1v7H3ZM13 3.5 21 3v8h-8ZM3 12h8v7l-8-1ZM13 12h8v8l-8-1Z"/></svg>
             </div>
             <h3>Windows</h3>
-            <p class="dl-size">79 MB &middot; .exe installer</p>
-            <a href="assets/live-postit-Setup-0.7.1.exe" class="btn primary">Download for Windows</a>
+            <p class="dl-size">117 MB &middot; .exe installer</p>
+            <a href="https://github.com/outlander420/live-postit-releases/releases/download/v0.8.0/live-postit-Setup-0.8.0.exe" class="btn primary">Download for Windows</a>
           </div>
           <div class="download-card reveal">
             <div class="dl-icon" style="background: var(--note-mint);">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></svg>
             </div>
             <h3>Linux</h3>
-            <p class="dl-size">89 MB &middot; .tar.gz archive</p>
-            <a href="assets/live-postit-0.7.1.tar.gz" class="btn primary">Download for Linux</a>
-            <p class="dl-alt"><a href="assets/live-postit-0.7.1.AppImage">Or AppImage (94 MB)</a></p>
+            <p class="dl-size">114 MB &middot; .tar.gz archive</p>
+            <a href="https://github.com/outlander420/live-postit-releases/releases/download/v0.8.0/live-postit-0.8.0.tar.gz" class="btn primary">Download for Linux</a>
+            <p class="dl-alt"><a href="https://github.com/outlander420/live-postit-releases/releases/download/v0.8.0/live-postit-0.8.0.AppImage">Or AppImage (119 MB)</a></p>
             <p class="dl-alt"><a href="assets/live-postit-installer.sh">One-click installer (auto desktop entry)</a></p>
           </div>
           <div class="download-card reveal">
@@ -432,7 +423,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M11 18.5h2"/></svg>
             </div>
             <h3>Android</h3>
-            <p class="dl-size">3.6 MB &middot; .apk</p>
+            <p class="dl-size">3.6 MB &middot; .apk &middot; v0.7.1 (0.8.0 APK coming soon)</p>
             <a href="assets/live-postit-0.7.1.apk" class="btn primary">Download for Android</a>
             <p class="dl-alt">Enable "Install unknown apps" for your browser, then open the file.</p>
           </div>
@@ -456,14 +447,14 @@
             <h3>Linux (AppImage)</h3>
             <ol>
               <li>Make it executable:
-                <pre>chmod +x live-postit-0.7.1.AppImage</pre>
+                <pre>chmod +x live-postit-0.8.0.AppImage</pre>
               </li>
               <li>Run it:
-                <pre>./live-postit-0.7.1.AppImage</pre>
+                <pre>./live-postit-0.8.0.AppImage</pre>
               </li>
               <li>If nothing opens, install <code>libfuse2</code> and try again.</li>
               <li>Still blank? Launch with
-                <pre>./live-postit-0.7.1.AppImage --no-sandbox --disable-gpu</pre>
+                <pre>./live-postit-0.8.0.AppImage --no-sandbox --disable-gpu</pre>
               </li>
             </ol>
             <p style="margin-top:14px;"><strong>Install to your apps menu</strong> (so it shows in your launcher):</p>
@@ -481,7 +472,7 @@
           Made with <span class="heart">&hearts;</span> by
           <a href="https://github.com/outlander420" target="_blank" rel="noopener">Yashvardhan</a>
         </p>
-        <p>Live PostIt &middot; v0.7.1</p>
+        <p>Live PostIt &middot; v0.8.0</p>
         <p class="fine">This site hosts release binaries and update metadata only. Source lives in a private repository.</p>
       </div>
     </footer>

@@ -2,9 +2,9 @@
 set -euo pipefail
 
 APPNAME="Live PostIt"
-APPIMAGE="live-postit-0.7.1.AppImage"
-VERSION="0.7.1"
-DOWNLOAD_URL="https://outlander420.github.io/live-postit-releases/assets/$APPIMAGE"
+APPIMAGE="live-postit-0.8.0.AppImage"
+VERSION="0.8.0"
+DOWNLOAD_URL="https://github.com/outlander420/live-postit-releases/releases/download/v0.8.0/$APPIMAGE"
 INSTALL_DIR="$HOME/.local/share/LivePostIt"
 BIN="$HOME/.local/bin"
 DESKTOP="$HOME/.local/share/applications/live-postit.desktop"
